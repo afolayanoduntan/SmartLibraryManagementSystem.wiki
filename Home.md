@@ -6,7 +6,7 @@
 
 1. The system will keep records of every library book.
 
-2. The books will be identified by a unique identifier (ISBN), title, author, publishing date and status.
+2. The books will be identified by title, author, status(Available, Borrowed, or Reserved).
 
 3. Administrator can add books to the catalog, update, and delete books.
 
